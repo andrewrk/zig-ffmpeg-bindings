@@ -5,7 +5,8 @@
     .minimum_zig_version = "0.18.0-dev.1869+5712fe4c6",
     .dependencies = .{
         .ffmpeg = .{
-            .path = "../ffmpeg",
+            .url = "git+https://github.com/allyourcodebase/ffmpeg?ref=11.0.x#5b922c026395861fe4d4014a363ba4dccaab5b78",
+            .hash = "ffmpeg-11.0.0+9.1.0-zT7QA4zvgAS_mrtSAEdQ_gh5d21xd9y2EtwruzLRAe5S",
         },
     },
     .paths = .{

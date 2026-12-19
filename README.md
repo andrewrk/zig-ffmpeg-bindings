@@ -14,7 +14,7 @@ no separate ffmpeg dependency is needed.
 1. Update `build.zig.zon`:
 
 ```
-zig fetch --save https://codeberg.org/andrewrk/ffmpeg-zig-bindings#1.0.x
+zig fetch --save git+https://codeberg.org/andrewrk/ffmpeg-zig-bindings#1.0.x
 ```
 
 2. Update `build.zig`:
